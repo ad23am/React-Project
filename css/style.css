@@ -1,0 +1,112 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+/* start navbar styling */
+
+nav {
+    background-color: darkgrey ip !important;
+    display: flexbox;
+    justify-content: right !important;
+}
+
+nav ul {
+    list-style: none;
+    display: inline-block;
+
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+
+}
+
+.navbar-light .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0,0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.nav span{
+    height: 4rem;
+}
+
+nav li a:hover {
+    color: black !important;
+    background-color: aliceblue !important;
+    padding: 3px;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    margin-left: 2px;
+}
+
+nav img {
+    width: 4rem;
+    margin-left: 1rem;
+    margin-right: 2rem;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+nav span {
+    position: relative;
+    right: -14px;
+}
+
+/* start header styling  */
+
+header {
+    background-color: rgb(227, 227, 227);
+    padding: 30px 0;
+}
+
+header img {
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    height: 350px;
+}
+
+/* main style */
+.cards {}
+
+/* start footer section  */
+
+footer ul li,
+h5,
+footer a {
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 1rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+footer h5 {
+    margin-top: 3rem;
+}
+
+
+footer li a {
+    color: black;
+}
+
+footer li a:hover {
+    color: blue;
+    background-color: aliceblue;
+    padding: 1px;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    margin-left: 1px;
+}
